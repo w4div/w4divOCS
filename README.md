@@ -7,7 +7,7 @@
 ![Phil](https://cdn.phototourl.com/anon/2026-11-28-e8d728a6-6577-4e6f-9535-3ec9b425ffe8.png) **Phil The Pill Capsule** or know as **Phil**! Full Name is **Phillipa Capsulon**.  **PHILLIPA CAPSULON** btw, NOT **Phillips** or **Philippines** ok😭😭 just warning ok😭😭
 
 **Personality**: **Phil** is an insecure and fearful Toon who often doubts her own abilities despite being knowledgeable in science and chemistry. She tends to underestimate herself, overthink her work, and worry about making mistakes. She enjoys conducting experiments but can become anxious, especially when faced with unfamiliar surroundings. Despite her fears, she is capable and dedicated to her scientific interests.
-- You can draw my OC or My Yumeship! I'll consider that a gift🎁! ,, you can draw for free if you want! send the pictures in Discord!
+- You can draw my OC, My Yumeship or ur ship that you ship my oc with!... I'll consider that a gift🎁! ,, you can draw for free if you want! send the pictures in Discord! or post it in Pinterest!!
 
 <div align="center">
 
@@ -16,3 +16,6 @@
 </div>
 
 ![Andorra](https://cdn.phototourl.com/anon/2026-12-12-6f55adc5-1f3a-4f89-9083-b50312d55f7f.png) This is **Andorra**🥺🥺 His Human name is **Marc Ferrer** *(MARK feh-RREH)* or **Mark Ferrer** !! physical age is **20** ! FPP is **Boku** and his Height is **173** cm.
+
+**Personality**: **Andorra** is a calm, independent, and reserved man who takes great pride in his country's history and traditions. Patient and diplomatic, he avoids unnecessary conflict and balances different perspectives well—thanks to his history with the co-princes—yet becomes surprisingly stubborn if anyone underestimates his small country or threatens his independence. While he has a familiar dynamic with France and Spain *(sometimes feeling France acts like an older brother, though they aren't actual siblings)*, he strictly values his personal space and dislikes their interference. He prefers meaningful conversations over small talk, loves the quiet peace of the Pyrenees mountains, and is steadily working on expressing his thoughts more openly without ever sacrificing his principles.
+- You can draw my OC, My Yumeship or ur ship that you ship my oc with!... I'll consider that a gift🎁! ,, you can draw for free if you want! send the pictures in Discord! or post it in Pinterest!!
