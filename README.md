@@ -17,5 +17,5 @@
 
 </div>
 
-![Andorra](https://sanimgcdn.com/u/9b194509694aa4f7487f6d15d9a0616b.png)
+![Andorra](https://cdn.phototourl.com/anon/2026-12-12-6f55adc5-1f3a-4f89-9083-b50312d55f7f.png)
 **WIP**
