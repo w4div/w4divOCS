@@ -8,7 +8,7 @@
 
 **Personality**: **Phil** is an insecure and fearful Toon who often doubts her own abilities despite being knowledgeable in science and chemistry. She tends to underestimate herself, overthink her work, and worry about making mistakes. She enjoys conducting experiments but can become anxious, especially when faced with unfamiliar surroundings. Despite her fears, she is capable and dedicated to her scientific interests.
 
-halo guys I feel like Dyle and Phil are like father-daughter, so I stopped yume him with her
+halo guys I feel like Dyle and Phil are like father-daughter, so I change my mind and stopped yume him with her
 
 - You can draw my OC, My Yumeship or ur ship that you ship my oc with!... I'll consider that a gift🎁! ,, you can draw for free if you want! send the pictures in Discord! or post it in Pinterest!!
 
